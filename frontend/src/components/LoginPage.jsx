@@ -138,11 +138,8 @@ export default function LoginPage() {
       {/* Sign-in side */}
       <section className="relative flex min-w-0 flex-1 flex-col overflow-y-auto bg-white px-6 py-5 sm:px-10 lg:rounded-[28px] lg:px-12">
         <div className="pointer-events-none absolute -left-24 -top-24 h-72 w-72 rounded-full bg-[radial-gradient(circle,rgba(72,229,194,0.22),transparent_65%)] lg:hidden" />
-        <header className="relative flex items-center justify-between">
-          <div className="flex items-center gap-2.5">
-            <BrandMark size={42} />
-            <span className="force-bold small text-[18px] tracking-[-0.02em]">U&amp;I Interiors</span>
-          </div>
+        {/* Only the clock up here; the brand sits with the form. Short screens drop it to save height. */}
+        <header className="relative flex items-center justify-end [@media(max-height:720px)]:hidden">
           <span className="inline-flex h-9 items-center gap-2 rounded-full border border-[#ececea] px-3.5 text-[12.5px] text-[#6b6b6b]" suppressHydrationWarning>
             <span className="h-1.5 w-1.5 rounded-full bg-[#2eb67d]" />
             {now
@@ -151,8 +148,15 @@ export default function LoginPage() {
           </span>
         </header>
 
-        <div className={`relative flex flex-1 items-center justify-center py-8 [@media(max-height:720px)]:py-4`}>
+        <div className={`relative flex flex-1 items-center justify-center py-6 [@media(max-height:720px)]:py-4`}>
           <form onSubmit={handleSubmit} className="auth-rise w-full max-w-[400px]">
+            <div className="mb-6 flex items-center gap-4 [@media(max-height:720px)]:mb-4 [@media(max-height:720px)]:gap-3">
+              <BrandMark size={64} className="[@media(max-height:720px)]:!h-12 [@media(max-height:720px)]:!w-12" />
+              <div className="min-w-0 leading-tight">
+                <p className="force-bold small text-[26px] tracking-[-0.025em] [@media(max-height:720px)]:text-[22px]">U&amp;I Interiors</p>
+                <p className="mt-1 text-[12.5px] tracking-[0.02em] text-[#8a8a8a]">Synchronising space with soul</p>
+              </div>
+            </div>
             <span className="inline-flex h-7 items-center gap-1.5 rounded-full bg-[#eef8cc] px-3 text-[12px] text-[#4d6b12]">
               <ShieldCheck className="h-3.5 w-3.5" /> Secure team access
             </span>

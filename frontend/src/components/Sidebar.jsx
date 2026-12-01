@@ -284,9 +284,9 @@ export default function Sidebar({ activeMenu, setActiveMenu, darkMode, allowedMe
       >
         <div className={`relative px-3 pb-1 pt-4 transition-all duration-300 ${collapsed ? "md:px-2" : ""}`}>
           <div className={`flex items-center gap-2.5 px-1.5 ${collapsed ? "md:flex-col md:gap-3 md:px-0" : ""}`}>
-            <BrandMark darkMode={darkMode} size={36} />
+            <BrandMark size={40} />
             <span className={`force-bold small min-w-0 flex-1 overflow-hidden whitespace-nowrap text-[17px] tracking-[-0.02em] transition-[max-width,opacity] duration-300 ${collapsed ? "md:max-w-0 md:flex-none md:opacity-0" : "max-w-[150px] opacity-100"} ${darkMode ? "text-white" : "text-[#171717]"}`}>
-              UIPL Docs
+              U&amp;I Interiors
             </span>
             <button
               onClick={() => setMobileOpen?.(false)}

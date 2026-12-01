@@ -140,8 +140,8 @@ export default function LoginPage() {
         <div className="pointer-events-none absolute -left-24 -top-24 h-72 w-72 rounded-full bg-[radial-gradient(circle,rgba(72,229,194,0.22),transparent_65%)] lg:hidden" />
         <header className="relative flex items-center justify-between">
           <div className="flex items-center gap-2.5">
-            <BrandMark size={38} />
-            <span className="force-bold small text-[18px] tracking-[-0.02em]">UIPL Docs</span>
+            <BrandMark size={42} />
+            <span className="force-bold small text-[18px] tracking-[-0.02em]">U&amp;I Interiors</span>
           </div>
           <span className="inline-flex h-9 items-center gap-2 rounded-full border border-[#ececea] px-3.5 text-[12.5px] text-[#6b6b6b]" suppressHydrationWarning>
             <span className="h-1.5 w-1.5 rounded-full bg-[#2eb67d]" />
